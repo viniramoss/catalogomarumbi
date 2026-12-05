@@ -4,7 +4,7 @@
       "atualizadoEm": "2026-11-17T21:02:23.502Z"
     },
     "marumbi3": {
-      "atualizadoEm": "2026-11-17T21:02:23.502Z"
+      "atualizadoEm": "2026-12-05T15:56:04.165Z"
     }
   },
   "produtos": [
@@ -210,7 +210,7 @@
         "marumbi3": {
           "codigo": "7",
           "nomeGranMoney": "COSTELA PONTA",
-          "preco": 26.99
+          "preco": 32.99
         }
       }
     },
@@ -227,7 +227,7 @@
         "marumbi3": {
           "codigo": "8",
           "nomeGranMoney": "COSTELA RIPA",
-          "preco": 28.99
+          "preco": 32.99
         }
       }
     },
@@ -760,7 +760,7 @@
         "marumbi3": {
           "codigo": "26",
           "nomeGranMoney": "PONTA DE PEITO",
-          "preco": 26.99
+          "preco": 29.99
         }
       }
     },
@@ -845,7 +845,7 @@
         "marumbi3": {
           "codigo": "140",
           "nomeGranMoney": "STROGONOFF DE CARNE",
-          "preco": 49.99
+          "preco": 59.99
         }
       }
     },
