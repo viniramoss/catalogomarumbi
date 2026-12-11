@@ -1,10 +1,10 @@
 {
   "lojas": {
     "marumbi1": {
-      "atualizadoEm": "2026-11-17T21:02:23.502Z"
+      "atualizadoEm": "2026-12-11T12:48:05.798Z"
     },
     "marumbi3": {
-      "atualizadoEm": "2026-12-09T17:02:06.085Z"
+      "atualizadoEm": "2026-12-11T12:48:05.803Z"
     }
   },
   "produtos": [
@@ -21,7 +21,7 @@
         "marumbi3": {
           "codigo": "1",
           "nomeGranMoney": "ACEM C/OSSO",
-          "preco": 32.99
+          "preco": 36.99
         }
       }
     },
@@ -188,12 +188,12 @@
         "marumbi1": {
           "codigo": "33",
           "nomeGranMoney": "CORAÇÃO DE FRANGO",
-          "preco": 45.99
+          "preco": 59.99
         },
         "marumbi3": {
           "codigo": "33",
           "nomeGranMoney": "CORAÇÃO DE FRANGO",
-          "preco": 39.99
+          "preco": 59.99
         }
       }
     },
@@ -384,7 +384,7 @@
         "marumbi3": {
           "codigo": "13",
           "nomeGranMoney": "FRALDINHA",
-          "preco": 49.99
+          "preco": 69.99
         }
       }
     },
@@ -499,7 +499,7 @@
         "marumbi3": {
           "codigo": "82",
           "nomeGranMoney": "MIGNON",
-          "preco": 79.99
+          "preco": 99.99
         }
       }
     },
@@ -516,7 +516,7 @@
         "marumbi3": {
           "codigo": "17",
           "nomeGranMoney": "MIOLO ALCATRA",
-          "preco": 69.99
+          "preco": 79.99
         }
       }
     },
@@ -760,7 +760,7 @@
         "marumbi3": {
           "codigo": "26",
           "nomeGranMoney": "PONTA DE PEITO",
-          "preco": 29.99
+          "preco": 34.99
         }
       }
     },
@@ -811,7 +811,7 @@
         "marumbi3": {
           "codigo": "30",
           "nomeGranMoney": "SETINHO",
-          "preco": 34.99
+          "preco": 39.99
         }
       }
     },
