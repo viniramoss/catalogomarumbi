@@ -1,10 +1,10 @@
 {
   "lojas": {
     "marumbi1": {
-      "atualizadoEm": "2026-12-11T12:48:05.798Z"
+      "atualizadoEm": "2026-12-22T14:05:51.270Z"
     },
     "marumbi3": {
-      "atualizadoEm": "2026-12-11T12:48:05.803Z"
+      "atualizadoEm": "2026-12-22T14:05:51.273Z"
     }
   },
   "produtos": [
@@ -16,7 +16,7 @@
         "marumbi1": {
           "codigo": "1",
           "nomeGranMoney": "ACEM COM OSSO",
-          "preco": 29.99
+          "preco": 38.99
         },
         "marumbi3": {
           "codigo": "1",
@@ -137,12 +137,12 @@
         "marumbi1": {
           "codigo": "12",
           "nomeGranMoney": "FILE COM MIGNON",
-          "preco": 42.99
+          "preco": 49.99
         },
         "marumbi3": {
           "codigo": "12",
           "nomeGranMoney": "FILÉ C/MIGNON",
-          "preco": 49.99
+          "preco": 69.99
         }
       }
     },
@@ -154,7 +154,7 @@
         "marumbi1": {
           "codigo": "5",
           "nomeGranMoney": "CONTRA FILE COM OSSO",
-          "preco": 39.99
+          "preco": 42.99
         },
         "marumbi3": {
           "codigo": "5",
@@ -176,7 +176,7 @@
         "marumbi3": {
           "codigo": "6",
           "nomeGranMoney": "CONTRA FILÉ S/OSSO",
-          "preco": 89.99
+          "preco": 99.99
         }
       }
     },
@@ -205,7 +205,7 @@
         "marumbi1": {
           "codigo": "7",
           "nomeGranMoney": "COSTELA PONTA",
-          "preco": 29.99
+          "preco": 34.99
         },
         "marumbi3": {
           "codigo": "7",
@@ -222,7 +222,7 @@
         "marumbi1": {
           "codigo": "8",
           "nomeGranMoney": "COSTELA RIPA",
-          "preco": 28.99
+          "preco": 34.99
         },
         "marumbi3": {
           "codigo": "8",
@@ -239,7 +239,7 @@
         "marumbi3": {
           "codigo": "57",
           "nomeGranMoney": "COSTELA SUINA",
-          "preco": 28.99
+          "preco": 34.99
         }
       }
     },
@@ -251,7 +251,7 @@
         "marumbi1": {
           "codigo": "56",
           "nomeGranMoney": "COSTELA SUINA C/ PELE",
-          "preco": 27.99
+          "preco": 34.99
         }
       }
     },
@@ -309,12 +309,12 @@
         "marumbi1": {
           "codigo": "9",
           "nomeGranMoney": "COXAO MOLE",
-          "preco": 47.99
+          "preco": 49.99
         },
         "marumbi3": {
           "codigo": "9",
           "nomeGranMoney": "COXÃO MOLE",
-          "preco": 59.99
+          "preco": 64.99
         }
       }
     },
@@ -326,7 +326,7 @@
         "marumbi1": {
           "codigo": "35",
           "nomeGranMoney": "COXINHA DA ASA",
-          "preco": 17.99
+          "preco": 19.99
         },
         "marumbi3": {
           "codigo": "35",
@@ -379,12 +379,12 @@
         "marumbi1": {
           "codigo": "13",
           "nomeGranMoney": "FRALDINHA",
-          "preco": 42.99
+          "preco": 69.99
         },
         "marumbi3": {
           "codigo": "13",
           "nomeGranMoney": "FRALDINHA",
-          "preco": 69.99
+          "preco": 79.99
         }
       }
     },
@@ -499,7 +499,7 @@
         "marumbi3": {
           "codigo": "82",
           "nomeGranMoney": "MIGNON",
-          "preco": 99.99
+          "preco": 129.99
         }
       }
     },
@@ -516,7 +516,7 @@
         "marumbi3": {
           "codigo": "17",
           "nomeGranMoney": "MIOLO ALCATRA",
-          "preco": 79.99
+          "preco": 89.99
         }
       }
     },
@@ -598,12 +598,12 @@
         "marumbi1": {
           "codigo": "58",
           "nomeGranMoney": "PALETA SUINA",
-          "preco": 14.99
+          "preco": 19.99
         },
         "marumbi3": {
           "codigo": "58",
           "nomeGranMoney": "PALETA SUÍNA",
-          "preco": 15.99
+          "preco": 19.99
         }
       }
     },
@@ -615,12 +615,12 @@
         "marumbi1": {
           "codigo": "60",
           "nomeGranMoney": "PANCETA",
-          "preco": 25.99
+          "preco": 34.99
         },
         "marumbi3": {
           "codigo": "60",
           "nomeGranMoney": "PANCETA SUINA",
-          "preco": 26.99
+          "preco": 34.99
         }
       }
     },
@@ -632,7 +632,7 @@
         "marumbi3": {
           "codigo": "22",
           "nomeGranMoney": "PATINHO",
-          "preco": 59.99
+          "preco": 64.99
         }
       }
     },
@@ -644,7 +644,7 @@
         "marumbi1": {
           "codigo": "22",
           "nomeGranMoney": "PATINHO SEM OSSO",
-          "preco": 47.99
+          "preco": 49.99
         }
       }
     },
@@ -702,12 +702,12 @@
         "marumbi1": {
           "codigo": "59",
           "nomeGranMoney": "PERNIL SUINO",
-          "preco": 14.99
+          "preco": 19.99
         },
         "marumbi3": {
           "codigo": "59",
           "nomeGranMoney": "PERNIL SUÍNO",
-          "preco": 15.99
+          "preco": 19.99
         }
       }
     },
@@ -731,7 +731,7 @@
         "marumbi1": {
           "codigo": "25",
           "nomeGranMoney": "PICANHA",
-          "preco": 79.99
+          "preco": 99.99
         }
       }
     },
@@ -743,7 +743,7 @@
         "marumbi3": {
           "codigo": "25",
           "nomeGranMoney": "PICANHA NELORE",
-          "preco": 99.99
+          "preco": 129.99
         }
       }
     },
@@ -755,7 +755,7 @@
         "marumbi1": {
           "codigo": "26",
           "nomeGranMoney": "PONTA DE PEITO",
-          "preco": 26.99
+          "preco": 34.99
         },
         "marumbi3": {
           "codigo": "26",
@@ -772,12 +772,12 @@
         "marumbi1": {
           "codigo": "27",
           "nomeGranMoney": "POSTA BRANCA",
-          "preco": 41.99
+          "preco": 44.99
         },
         "marumbi3": {
           "codigo": "27",
           "nomeGranMoney": "POSTA BRANCA",
-          "preco": 42.99
+          "preco": 49.99
         }
       }
     },
@@ -789,12 +789,12 @@
         "marumbi1": {
           "codigo": "28",
           "nomeGranMoney": "POSTA VERMELHA",
-          "preco": 41.99
+          "preco": 44.99
         },
         "marumbi3": {
           "codigo": "28",
           "nomeGranMoney": "POSTA VERMELHA",
-          "preco": 44.99
+          "preco": 49.99
         }
       }
     },
@@ -806,7 +806,7 @@
         "marumbi1": {
           "codigo": "30",
           "nomeGranMoney": "SETINHO",
-          "preco": 32.99
+          "preco": 39.99
         },
         "marumbi3": {
           "codigo": "30",
