@@ -4,7 +4,7 @@
       "atualizadoEm": "2026-12-22T14:05:51.270Z"
     },
     "marumbi3": {
-      "atualizadoEm": "2026-12-22T14:05:51.273Z"
+      "atualizadoEm": "2026-12-23T13:24:22.508Z"
     }
   },
   "produtos": [
@@ -176,7 +176,7 @@
         "marumbi3": {
           "codigo": "6",
           "nomeGranMoney": "CONTRA FILÉ S/OSSO",
-          "preco": 99.99
+          "preco": 129.99
         }
       }
     },
@@ -239,7 +239,7 @@
         "marumbi3": {
           "codigo": "57",
           "nomeGranMoney": "COSTELA SUINA",
-          "preco": 34.99
+          "preco": 39.99
         }
       }
     },
@@ -603,7 +603,7 @@
         "marumbi3": {
           "codigo": "58",
           "nomeGranMoney": "PALETA SUÍNA",
-          "preco": 19.99
+          "preco": 29.99
         }
       }
     },
@@ -707,7 +707,7 @@
         "marumbi3": {
           "codigo": "59",
           "nomeGranMoney": "PERNIL SUÍNO",
-          "preco": 19.99
+          "preco": 29.99
         }
       }
     },
